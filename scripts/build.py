@@ -14,29 +14,29 @@ sys.path.insert(0, str(RAIZ / "conteudo"))
 import paginas as C  # noqa: E402
 
 REPO = "imersao-chat-agentes"
-GITHUB = f"https://github.com/inematds/{REPO}"
-SITE = f"https://inematds.github.io/{REPO}/"
+GITHUB = f"https://github.com/linnoff88-dev/{REPO}"
+SITE = f"https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/{REPO}/"
 
 UI = {
     "pt": dict(lang="pt-BR", idioma="Idioma", manha="Manhã", tarde="Tarde", inicio="Início",
                temaClaro="Tema claro", temaEscuro="Tema escuro", copiar="Copiar", copiado="Copiado",
                selecione="Selecione e copie", apresentar="Apresentar", ant="← Anterior", prox="Próximo →",
                sair="Sair (Esc)", pronto="Pronto quando", aprofunde="Para ir além", anterior="Anterior",
-               proximo="Próximo", abrir="Abrir", rodape="Imersão Do chat ao agente · INEMA.CLUB",
+               proximo="Próximo", abrir="Abrir", rodape="Imersão Do chat ao agente · ARCKHÉ AI",
                dica_apresentar="Dica: o botão Apresentar mostra um slide por tela; use as setas do teclado.",
                topicos="Os tópicos", dia="Dia 1", saiba="Ver os tópicos"),
     "en": dict(lang="en", idioma="Language", manha="Morning", tarde="Afternoon", inicio="Home",
                temaClaro="Light theme", temaEscuro="Dark theme", copiar="Copy", copiado="Copied",
                selecione="Select and copy", apresentar="Present", ant="← Previous", prox="Next →",
                sair="Exit (Esc)", pronto="Done when", aprofunde="Go further", anterior="Previous",
-               proximo="Next", abrir="Open", rodape="Immersion From chat to agent · INEMA.CLUB",
+               proximo="Next", abrir="Open", rodape="Immersion From chat to agent · ARCKHÉ AI",
                dica_apresentar="Tip: the Present button shows one slide per screen; use the arrow keys.",
                topicos="The topics", dia="Day 1", saiba="See the topics"),
     "es": dict(lang="es", idioma="Idioma", manha="Mañana", tarde="Tarde", inicio="Inicio",
                temaClaro="Tema claro", temaEscuro="Tema oscuro", copiar="Copiar", copiado="Copiado",
                selecione="Selecciona y copia", apresentar="Presentar", ant="← Anterior", prox="Siguiente →",
                sair="Salir (Esc)", pronto="Listo cuando", aprofunde="Para ir más allá", anterior="Anterior",
-               proximo="Siguiente", abrir="Abrir", rodape="Inmersión Del chat al agente · INEMA.CLUB",
+               proximo="Siguiente", abrir="Abrir", rodape="Inmersión Del chat al agente · ARCKHÉ AI",
                dica_apresentar="Consejo: el botón Presentar muestra una diapositiva por pantalla; usa las flechas del teclado.",
                topicos="Los temas", dia="Día 1", saiba="Ver los temas"),
 }
@@ -235,9 +235,9 @@ def rel(de_pid, de_lang, para_pid, para_lang):
     return ("../" * prof + url_pagina(para_pid, para_lang)) or "./"
 
 
-BACKLINK = ('<!-- inema-backlink:v1 -->\n<p style="display:block;width:100%;text-align:center;font-size:.85rem;margin:.75rem 0 0;opacity:.85">'
-            '<a href="https://www.inema.club/cursos/398-do-chat-ao-agente-dia-1-terminal-ssh-git-e-o-seu-jarvis-em-slides-com-os-comandos/" style="color:inherit;text-decoration:underline">Ficha completa deste curso no INEMA.CLUB</a> · '
-            '<a href="https://www.inema.club/aprender-inteligencia-artificial/" style="color:inherit;text-decoration:underline">Guia: como aprender inteligência artificial</a></p>\n<!-- /inema-backlink:v1 -->\n')
+BACKLINK = ('<!-- arckhe-backlink:v1 -->\n<p style="display:block;width:100%;text-align:center;font-size:.85rem;margin:.75rem 0 0;opacity:.85">'
+            '<a href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/cursos/398-do-chat-ao-agente-dia-1-terminal-ssh-git-e-o-seu-jarvis-em-slides-com-os-comandos/" style="color:inherit;text-decoration:underline">Ficha completa deste curso no ARCKHÉ AI</a> · '
+            '<a href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/aprender-inteligencia-artificial/" style="color:inherit;text-decoration:underline">Guia: como aprender inteligência artificial</a></p>\n<!-- /arckhe-backlink:v1 -->\n')
 
 
 def moldura(pid, lang, titulo, descricao, corpo, ui, slides=False):
@@ -271,11 +271,9 @@ def moldura(pid, lang, titulo, descricao, corpo, ui, slides=False):
 <body>
 <div class="topo"><div class="wrap">
   <span class="marca">
-    <a class="logo" href="{rel(pid, lang, "", lang)}">🧭 {html.escape(t(C.MARCA))}</a>
+    <a class="logo" href="{rel(pid, lang, "", lang)}">{html.escape(t(C.MARCA))}</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Menu">{menu}</nav>
   <span class="lang" aria-label="{ui['idioma']}">{langs}</span>
@@ -285,7 +283,7 @@ def moldura(pid, lang, titulo, descricao, corpo, ui, slides=False):
 <footer><div class="wrap">
   <nav aria-label="Rodapé">
     <span>{ui['rodape']}</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <a href="{GITHUB}" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">{ui['temaClaro']}</button>

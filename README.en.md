@@ -1,5 +1,8 @@
 # From chat to agent Workshop · Day 1
 
+![ARCKHÉ AI](capa/capa.png)
+
+
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## What it is
@@ -11,9 +14,9 @@ files, Telegram and its channels, the different versions of Jarvis, commercially
 topic has its own presentation page with a short explanation, a simple diagram, and ready-to-copy commands for Mac,
 Windows, and the VPS.
 
-- **Open:** https://inematds.github.io/imersao-chat-agentes/en/
-- **Morning:** https://inematds.github.io/imersao-chat-agentes/en/manha/
-- **Afternoon:** https://inematds.github.io/imersao-chat-agentes/en/tarde/
+- **Open:** https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/en/
+- **Morning:** https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/en/manha/
+- **Afternoon:** https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/en/tarde/
 - In English: `/en/` · in Spanish: `/es/`
 
 Each page has a **Present** button. Slides appear one per screen. Use the arrow keys to navigate and Esc to exit.
@@ -22,10 +25,10 @@ To open a specific slide directly, use `…/en/manha/1-terminal-ssh/#apresentar-
 ## The three views
 
 - **Roadmap (what to understand):** these pages.
-- **Kit (what runs):** the [workshop box](https://github.com/inematds/chat-agentes-docker) (everything in one Docker container) and
-  [INTELECTO](https://github.com/inematds/intelecto) / [INTELECTO v2](https://github.com/inematds/intelecto-v2).
+- **Kit (what runs):** the [workshop box](https://github.com/linnoff88-dev/chat-agentes-docker) (everything in one Docker container) and
+  [INTELECTO](https://github.com/linnoff88-dev/intelecto) / [INTELECTO v2](https://github.com/linnoff88-dev/intelecto-v2).
 - **Playbook (from an empty folder to a working system):** the tested step-by-step instructions are in
-  [`chat-agentes-docker/PASSO-A-PASSO.md`](https://github.com/inematds/chat-agentes-docker/blob/main/PASSO-A-PASSO.md).
+  [`chat-agentes-docker/PASSO-A-PASSO.md`](https://github.com/linnoff88-dev/chat-agentes-docker/blob/main/PASSO-A-PASSO.md).
 
 ## The process from start to finish
 
@@ -34,7 +37,7 @@ To open a specific slide directly, use `…/en/manha/1-terminal-ssh/#apresentar-
 | 1 | Write or update the content (PT) | edit `conteudo/paginas.py` | 🧠 session with Nei |
 | 2 | Generate the PT pages | `python3 scripts/build.py --lang=pt` | ⚙️ script |
 | 3 | List the text to translate | `python3 scripts/build.py --textos` | ⚙️ script |
-| 4 | Translate missing text (EN/ES) using the central translator | `python3 scripts/traduz.py en es` | 🤖 `inema-traduz` (subscription) |
+| 4 | Translate missing text (EN/ES) using the central translator | `python3 scripts/traduz.py en es` | 🤖 `arckhe-traduz` (subscription) |
 | 5 | Generate PT, EN, and ES and check that every string is translated | `python3 scripts/build.py --estrito` | ⚙️ script |
 | 6 | Check links and text | `python3 scripts/confere.py` | ⚙️ script |
 | 7 | Publish | `git add -A && git commit -m "…" && git push` | 🧠 session |
@@ -56,10 +59,10 @@ python3 -m http.server 8000   # open http://localhost:8000
 ```
 conteudo/paginas.py   content for all pages (single source, PT)
 scripts/build.py      generator (PT at the root, EN in en/, ES in es/)
-scripts/traduz.py     translation through inema-traduz (never via API)
+scripts/traduz.py     translation through arckhe-traduz (never via API)
 scripts/confere.py    checks internal links, commands, and untranslated text
 i18n/en.json, es.json translated text (PT → translation)
-assets/site.css, .js  styling (shared with the INEMA guide) and presentation mode
+assets/site.css, .js  styling (shared with the ARCKHÉ AI guide) and presentation mode
 manha/, tarde/        generated pages (do not edit by hand)
 ```
 

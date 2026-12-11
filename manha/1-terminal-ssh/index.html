@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Terminal e SSH: a base de acesso · Do chat ao agente</title>
 <meta name="description" content="O terminal é a porta de entrada do agente. Você aprende a abrir, andar entre pastas, criar e apagar com segurança, rodar scripts e entrar numa VPS com chave SSH, sem senha.">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/imersao-chat-agentes/manha/1-terminal-ssh/"><link rel="alternate" hreflang="en" href="https://inematds.github.io/imersao-chat-agentes/en/manha/1-terminal-ssh/"><link rel="alternate" hreflang="es" href="https://inematds.github.io/imersao-chat-agentes/es/manha/1-terminal-ssh/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/manha/1-terminal-ssh/"><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/en/manha/1-terminal-ssh/"><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/es/manha/1-terminal-ssh/">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧭</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
@@ -14,11 +14,9 @@
 <body>
 <div class="topo"><div class="wrap">
   <span class="marca">
-    <a class="logo" href="../../">🧭 Do chat ao agente</a>
+    <a class="logo" href="../../">Do chat ao agente</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Menu"><a href="../../">Início</a><a class="on" href="../../manha/">Manhã</a><a href="../../tarde/">Tarde</a></nav>
   <span class="lang" aria-label="Idioma"><a class="on" aria-current="true" href="../../manha/1-terminal-ssh/">PT</a><a href="../../en/manha/1-terminal-ssh/">EN</a><a href="../../es/manha/1-terminal-ssh/">ES</a></span>
@@ -147,13 +145,13 @@
 <span class="c"># se aparecer &quot;PasswordAuthentication yes&quot; (ex.: 50-cloud-init.conf), abra esse arquivo com sudo nano e troque para no</span>
 <span class="p">$ </span><span class="cmd">sudo sshd -t</span>
 <span class="p">$ </span><span class="cmd">sudo systemctl restart ssh</span></pre><div class="rodape">Este bloco pede senha ou resposta no meio: o <b>Copiar</b> copia uma linha por vez. Cole, rode, responda e clique de novo.</div></div></div><p class="alerta"><b>Antes de fechar a janela atual:</b> abra outra e rode <code>ssh vps</code>. Se entrar, pode fechar. Se não, volte e desfaça.</p></article></div></div></section>
-<section class="extra"><div class="wrap"><div class="pronto"><h3>✓ Pronto quando</h3><ul><li><code>pwd</code> mostra a sua pasta <code>projetos</code> e <code>ls</code> lista o que você criou</li><li><code>./ola.sh</code> (ou <code>.\ola.bat</code>) mostra "Ola, terminal"</li><li><code>ssh vps</code> entra sem pedir senha e <code>ssh -T git@github.com</code> responde com o seu usuário</li><li><code>claude --version</code> ou <code>codex login status</code> funciona dentro da VPS, numa sessão do tmux</li></ul></div><div class="pronto" style="border-left-color:var(--fill);margin-top:16px"><h3>Para ir além</h3><ul><li><a href="https://inematds.github.io/do-chat-ao-agente-terminal-v72/" target="_blank" rel="noopener">Curso Do chat ao agente · degrau 1: o terminal</a></li></ul></div><div class="vizinhos" style="margin-top:26px"><a href="../../manha/"><small>Manhã</small><b>Os tópicos</b></a><a class="prox" href="../../manha/2-wsl/"><small>Próximo</small><b>WSL: o Linux dentro do Windows</b></a></div></div></section></main>
+<section class="extra"><div class="wrap"><div class="pronto"><h3>✓ Pronto quando</h3><ul><li><code>pwd</code> mostra a sua pasta <code>projetos</code> e <code>ls</code> lista o que você criou</li><li><code>./ola.sh</code> (ou <code>.\ola.bat</code>) mostra "Ola, terminal"</li><li><code>ssh vps</code> entra sem pedir senha e <code>ssh -T git@github.com</code> responde com o seu usuário</li><li><code>claude --version</code> ou <code>codex login status</code> funciona dentro da VPS, numa sessão do tmux</li></ul></div><div class="pronto" style="border-left-color:var(--fill);margin-top:16px"><h3>Para ir além</h3><ul><li><a href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/do-chat-ao-agente-terminal-v72/" target="_blank" rel="noopener">Curso Do chat ao agente · degrau 1: o terminal</a></li></ul></div><div class="vizinhos" style="margin-top:26px"><a href="../../manha/"><small>Manhã</small><b>Os tópicos</b></a><a class="prox" href="../../manha/2-wsl/"><small>Próximo</small><b>WSL: o Linux dentro do Windows</b></a></div></div></section></main>
 <div class="controle" role="group" aria-label="Apresentar"><button type="button" data-ant>← Anterior</button><span></span><button type="button" data-prox>Próximo →</button><button type="button" data-sair>Sair (Esc)</button></div>
 <footer><div class="wrap">
   <nav aria-label="Rodapé">
-    <span>Imersão Do chat ao agente · INEMA.CLUB</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/imersao-chat-agentes" target="_blank" rel="noopener">GitHub</a>
+    <span>Imersão Do chat ao agente · ARCKHÉ AI</span>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-imersao-chat-agentes" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>

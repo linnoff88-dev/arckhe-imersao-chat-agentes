@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>WSL: Linux dentro de Windows · Del chat al agente</title>
 <meta name="description" content="WSL ejecuta un Ubuntu de verdad dentro de Windows. Con WSL puedes usar en tu PC los mismos comandos que en la VPS y en Mac. Hoy es opcional: tú decides si te conviene.">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/imersao-chat-agentes/manha/2-wsl/"><link rel="alternate" hreflang="en" href="https://inematds.github.io/imersao-chat-agentes/en/manha/2-wsl/"><link rel="alternate" hreflang="es" href="https://inematds.github.io/imersao-chat-agentes/es/manha/2-wsl/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/manha/2-wsl/"><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/en/manha/2-wsl/"><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/es/manha/2-wsl/">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧭</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
@@ -14,11 +14,9 @@
 <body>
 <div class="topo"><div class="wrap">
   <span class="marca">
-    <a class="logo" href="../../../es/">🧭 Del chat al agente</a>
+    <a class="logo" href="../../../es/">Del chat al agente</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Menu"><a href="../../../es/">Inicio</a><a class="on" href="../../../es/manha/">Mañana</a><a href="../../../es/tarde/">Tarde</a></nav>
   <span class="lang" aria-label="Idioma"><a href="../../../manha/2-wsl/">PT</a><a href="../../../en/manha/2-wsl/">EN</a><a class="on" aria-current="true" href="../../../es/manha/2-wsl/">ES</a></span>
@@ -50,13 +48,13 @@
 <span class="p">$ </span><span class="cmd">exit</span></pre></div></div></article><article class="slide" id="s5"><header><span class="n">5</span><h3>Con WSL, todo lo de la parte 1 funciona igual</h3></header><p class="txt">Dentro de Ubuntu, usa la pestaña <b>Mac / Linux</b> de los comandos. Vuelve a configurar la llave SSH e instala Git, Claude y Codex allí: Linux tiene su propia carpeta <code>~/.ssh</code>.</p><div class="corpo"><div class="term" data-linha="1"><div class="barra"><span class="bol"></span><span class="bol"></span><span class="bol"></span><span class="abas"><span class="aba" aria-selected="true">WSL (Ubuntu)</span></span><button class="copia" type="button">Copiar</button></div><pre data-so="wslubuntu"><span class="p">$ </span><span class="cmd">sudo apt update &amp;&amp; sudo apt install -y git curl</span>
 <span class="p">$ </span><span class="cmd">ssh-keygen -t ed25519 -C &quot;meu-pc-wsl&quot;</span>
 <span class="p">$ </span><span class="cmd">curl -fsSL https://claude.ai/install.sh | bash</span></pre><div class="rodape">Este bloque te pide una contraseña o una respuesta durante la ejecución: el botón <b>Copiar</b> copia una línea a la vez. Pega, ejecuta, responde y vuelve a hacer clic.</div></div></div></article></div></div></section>
-<section class="extra"><div class="wrap"><div class="pronto"><h3>✓ Listo cuando</h3><ul><li><code>wsl -l -v</code> muestra que Ubuntu usa la versión 2</li><li>Dentro de WSL, <code>cd ~/projetos &amp;&amp; pwd</code> muestra <code>/home/&lt;user&gt;/projetos</code></li><li><code>explorer.exe .</code> abre esa carpeta en el Explorador de Windows</li></ul></div><div class="pronto" style="border-left-color:var(--fill);margin-top:16px"><h3>Para ir más allá</h3><ul><li><a href="https://github.com/inematds/chat-agentes-docker/blob/main/PASSO-A-PASSO.md" target="_blank" rel="noopener">Caja de la inmersión: paso a paso de WSL2 + Ubuntu</a></li></ul></div><div class="vizinhos" style="margin-top:26px"><a href="../../../es/manha/1-terminal-ssh/"><small>Anterior</small><b>Terminal y SSH: lo básico para conectarte</b></a><a class="prox" href="../../../es/manha/3-docker/"><small>Siguiente</small><b>Docker en tu PC y en la VPS</b></a></div></div></section></main>
+<section class="extra"><div class="wrap"><div class="pronto"><h3>✓ Listo cuando</h3><ul><li><code>wsl -l -v</code> muestra que Ubuntu usa la versión 2</li><li>Dentro de WSL, <code>cd ~/projetos &amp;&amp; pwd</code> muestra <code>/home/&lt;user&gt;/projetos</code></li><li><code>explorer.exe .</code> abre esa carpeta en el Explorador de Windows</li></ul></div><div class="pronto" style="border-left-color:var(--fill);margin-top:16px"><h3>Para ir más allá</h3><ul><li><a href="https://github.com/linnoff88-dev/chat-agentes-docker/blob/main/PASSO-A-PASSO.md" target="_blank" rel="noopener">Caja de la inmersión: paso a paso de WSL2 + Ubuntu</a></li></ul></div><div class="vizinhos" style="margin-top:26px"><a href="../../../es/manha/1-terminal-ssh/"><small>Anterior</small><b>Terminal y SSH: lo básico para conectarte</b></a><a class="prox" href="../../../es/manha/3-docker/"><small>Siguiente</small><b>Docker en tu PC y en la VPS</b></a></div></div></section></main>
 <div class="controle" role="group" aria-label="Presentar"><button type="button" data-ant>← Anterior</button><span></span><button type="button" data-prox>Siguiente →</button><button type="button" data-sair>Salir (Esc)</button></div>
 <footer><div class="wrap">
   <nav aria-label="Rodapé">
-    <span>Inmersión Del chat al agente · INEMA.CLUB</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/imersao-chat-agentes" target="_blank" rel="noopener">GitHub</a>
+    <span>Inmersión Del chat al agente · ARCKHÉ AI</span>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-imersao-chat-agentes" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>

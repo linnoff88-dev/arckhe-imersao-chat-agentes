@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Terminal and SSH: the basics of access · From chat to agent</title>
 <meta name="description" content="The terminal is how you get started with your agent. You learn to open it, move between folders, create and delete things safely, run scripts, and log in to a VPS with an SSH key and no password.">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/imersao-chat-agentes/manha/1-terminal-ssh/"><link rel="alternate" hreflang="en" href="https://inematds.github.io/imersao-chat-agentes/en/manha/1-terminal-ssh/"><link rel="alternate" hreflang="es" href="https://inematds.github.io/imersao-chat-agentes/es/manha/1-terminal-ssh/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/manha/1-terminal-ssh/"><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/en/manha/1-terminal-ssh/"><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/es/manha/1-terminal-ssh/">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧭</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
@@ -14,11 +14,9 @@
 <body>
 <div class="topo"><div class="wrap">
   <span class="marca">
-    <a class="logo" href="../../../en/">🧭 From chat to agent</a>
+    <a class="logo" href="../../../en/">From chat to agent</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Menu"><a href="../../../en/">Home</a><a class="on" href="../../../en/manha/">Morning</a><a href="../../../en/tarde/">Afternoon</a></nav>
   <span class="lang" aria-label="Language"><a href="../../../manha/1-terminal-ssh/">PT</a><a class="on" aria-current="true" href="../../../en/manha/1-terminal-ssh/">EN</a><a href="../../../es/manha/1-terminal-ssh/">ES</a></span>
@@ -147,13 +145,13 @@
 <span class="c"># If you see &quot;PasswordAuthentication yes&quot; (for example, in 50-cloud-init.conf), open that file with sudo nano and change yes to no.</span>
 <span class="p">$ </span><span class="cmd">sudo sshd -t</span>
 <span class="p">$ </span><span class="cmd">sudo systemctl restart ssh</span></pre><div class="rodape">This block asks for a password or a response as you go. <b>Copy</b> copies one line at a time. Paste it, run it, respond, and click again.</div></div></div><p class="alerta"><b>Before closing the current window:</b> open another window and run <code>ssh vps</code>. If you get in, you can close the original window. If you can't, go back and undo the change.</p></article></div></div></section>
-<section class="extra"><div class="wrap"><div class="pronto"><h3>✓ Done when</h3><ul><li><code>pwd</code> shows your <code>projetos</code> folder and <code>ls</code> lists what you created</li><li><code>./ola.sh</code> (or <code>.\ola.bat</code>) displays "Ola, terminal"</li><li><code>ssh vps</code> logs you in without asking for a password and <code>ssh -T git@github.com</code> responds with your username</li><li><code>claude --version</code> or <code>codex login status</code> works on your VPS in a tmux session</li></ul></div><div class="pronto" style="border-left-color:var(--fill);margin-top:16px"><h3>Go further</h3><ul><li><a href="https://inematds.github.io/do-chat-ao-agente-terminal-v72/" target="_blank" rel="noopener">From chat to agent course · step 1: the terminal</a></li></ul></div><div class="vizinhos" style="margin-top:26px"><a href="../../../en/manha/"><small>Morning</small><b>The topics</b></a><a class="prox" href="../../../en/manha/2-wsl/"><small>Next</small><b>WSL: Linux inside Windows</b></a></div></div></section></main>
+<section class="extra"><div class="wrap"><div class="pronto"><h3>✓ Done when</h3><ul><li><code>pwd</code> shows your <code>projetos</code> folder and <code>ls</code> lists what you created</li><li><code>./ola.sh</code> (or <code>.\ola.bat</code>) displays "Ola, terminal"</li><li><code>ssh vps</code> logs you in without asking for a password and <code>ssh -T git@github.com</code> responds with your username</li><li><code>claude --version</code> or <code>codex login status</code> works on your VPS in a tmux session</li></ul></div><div class="pronto" style="border-left-color:var(--fill);margin-top:16px"><h3>Go further</h3><ul><li><a href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/do-chat-ao-agente-terminal-v72/" target="_blank" rel="noopener">From chat to agent course · step 1: the terminal</a></li></ul></div><div class="vizinhos" style="margin-top:26px"><a href="../../../en/manha/"><small>Morning</small><b>The topics</b></a><a class="prox" href="../../../en/manha/2-wsl/"><small>Next</small><b>WSL: Linux inside Windows</b></a></div></div></section></main>
 <div class="controle" role="group" aria-label="Present"><button type="button" data-ant>← Previous</button><span></span><button type="button" data-prox>Next →</button><button type="button" data-sair>Exit (Esc)</button></div>
 <footer><div class="wrap">
   <nav aria-label="Rodapé">
-    <span>Immersion From chat to agent · INEMA.CLUB</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/imersao-chat-agentes" target="_blank" rel="noopener">GitHub</a>
+    <span>Immersion From chat to agent · ARCKHÉ AI</span>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-imersao-chat-agentes" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Light theme</button>
 </div></footer>

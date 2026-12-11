@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Traduz i18n/_textos.json para en/es pelo tradutor central (inema-traduz, pela assinatura; nunca API).
+"""Traduz i18n/_textos.json para en/es pelo tradutor central (arckhe-traduz, pela assinatura; nunca API).
 
 Uso: python3 scripts/traduz.py en es        # só traduz o que ainda falta em i18n/<lang>.json
 Cada lote vai como array JSON; a resposta tem de ser um array do mesmo tamanho.
@@ -9,7 +9,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
-TRADUZ = os.path.expanduser("~/projetos/wifi/scripts/inema-traduz")
+TRADUZ = os.path.expanduser("~/projetos/wifi/scripts/arckhe-traduz")
 NOMES = {"en": "inglês (EN, público global)", "es": "espanhol (ES, América Latina)"}
 GLOSSARIO = {
     "en": '"Do chat ao agente" → "From chat to agent"; "Manhã" → "Morning"; "Tarde" → "Afternoon"; "Dia 1" → "Day 1"; "Pronto quando" → "Done when"',
@@ -25,7 +25,7 @@ Regras:
 - Responda SOMENTE com um array JSON de strings, do mesmo tamanho e na mesma ordem. Nada antes nem depois.
 - Mantenha intacto o que estiver entre crases (`assim`), caminhos, comandos, nomes de arquivos, URLs e números.
 - Mantenha as marcas **negrito** em volta do trecho traduzido equivalente.
-- Não traduza nomes próprios: INEMA.CLUB, INTELECTO, Jarvis, Claude, Codex, Claude Code, GitHub, Telegram, BotFather,
+- Não traduza nomes próprios: ARCKHÉ AI, INTELECTO, Jarvis, Claude, Codex, Claude Code, GitHub, Telegram, BotFather,
   PowerShell, WSL, Docker, Termius, OpenClaw, Hermes Agent, Manus, Vercel, Conductor, v3.
 - Glossário: {GLOSSARIO[lang]}.
 - Tom direto, "you"/"tú" informal, frases curtas, sem acrescentar nada.

@@ -8,11 +8,11 @@ dos READMEs do INTELECTO e da documentação oficial. IPs de exemplo usam a faix
 
 MARCA = "Do chat ao agente"
 
-CURSO_TERMINAL = "https://inematds.github.io/do-chat-ao-agente-terminal-v72/"
-CURSO_JARVIS = "https://inematds.github.io/do-chat-ao-agente-jarvis-v72/"
-CAIXA = "https://inematds.github.io/chat-agentes-docker/guia/"
-INTELECTO = "https://github.com/inematds/intelecto"
-INTELECTO_V2 = "https://github.com/inematds/intelecto-v2"
+CURSO_TERMINAL = "https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/do-chat-ao-agente-terminal-v72/"
+CURSO_JARVIS = "https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/do-chat-ao-agente-jarvis-v72/"
+CAIXA = "https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/guia/"
+INTELECTO = "https://github.com/linnoff88-dev/intelecto"
+INTELECTO_V2 = "https://github.com/linnoff88-dev/intelecto-v2"
 
 INICIO = dict(
     trilha="Imersão presencial · 11 a 13/12/2026 · Dia 1",
@@ -21,7 +21,7 @@ INICIO = dict(
     lead="De manhã você aprende a base que ninguém ensina: terminal, pastas, chave SSH, servidor, Git e os arquivos que guiam a IA. À tarde você monta o seu Jarvis, um assistente com memória que conversa pelo Telegram.",
     fatos=["Mac, Windows e servidor (VPS) lado a lado",
            "Cada tópico vira apresentação com os comandos prontos para copiar",
-           "Grátis no INEMA.CLUB"],
+           "Grátis no ARCKHÉ AI"],
     visual=("fluxo", [("⌨️", "Terminal", "Mac · Windows"), ("📁", "Pastas", "~/projetos"),
                       ("🔑", "Chave SSH", "PC → VPS"), ("🤖", "Agente", "Claude · Codex")]),
     kicker="Os dois turnos",
@@ -289,7 +289,7 @@ PAGINAS.append(dict(
     pronto=["`wsl -l -v` mostra o Ubuntu na versão 2",
             "Dentro do WSL, `cd ~/projetos && pwd` mostra `/home/<user>/projetos`",
             "`explorer.exe .` abre essa pasta no Explorador do Windows"],
-    aprofunde=[("Caixa da imersão: passo a passo do WSL2 + Ubuntu", "https://github.com/inematds/chat-agentes-docker/blob/main/PASSO-A-PASSO.md")],
+    aprofunde=[("Caixa da imersão: passo a passo do WSL2 + Ubuntu", "https://github.com/linnoff88-dev/chat-agentes-docker/blob/main/PASSO-A-PASSO.md")],
 ))
 
 # =====================================================================================================
@@ -336,7 +336,7 @@ PAGINAS.append(dict(
              dica=("`restart: unless-stopped`", "é o que mantém a caixa ligada na VPS depois de um reinício do servidor.")),
         dict(t="A caixa da imersão",
              txt=["O projeto **chat-agentes-docker** traz pronto o que os três dias usam: Claude Code e Codex, Git, Node 22, Python, Whisper e os kits já baixados. A caixa traz as ferramentas; o login da sua assinatura e os tokens continuam sendo seus."],
-             cmd=cmd((MAC, ["cd ~/projetos", "git clone https://github.com/inematds/chat-agentes-docker.git", "cd chat-agentes-docker",
+             cmd=cmd((MAC, ["cd ~/projetos", "git clone https://github.com/linnoff88-dev/chat-agentes-docker.git", "cd chat-agentes-docker",
                             "# siga o README: ele mostra como subir a caixa e onde ficam os logins"])),
              pontos=["No PC: bom para testar sem instalar nada no sistema", "Na VPS: a caixa fica ligada 24 horas com `restart: unless-stopped`",
                      "Logins do Claude e do Codex ficam num volume: não somem quando a caixa é recriada"]),
@@ -527,7 +527,7 @@ PAGINAS.append(dict(
              vis=("colunas", [("💬", "Só no chat", ["Some ao fechar", "Cada sessão repete as mesmas perguntas", "Erros voltam"]),
                               ("📁", "Em arquivos", ["Fica no disco e no Git", "Qualquer agente retoma", "Erro vira regra escrita"])])),
         dict(t="A estrutura que usamos aqui",
-             txt=["Todo projeto da INEMA tem o mesmo núcleo. Um agente novo, Claude ou Codex, lê estes arquivos e continua de onde o outro parou."],
+             txt=["Todo projeto da ARCKHÉ AI tem o mesmo núcleo. Um agente novo, Claude ou Codex, lê estes arquivos e continua de onde o outro parou."],
              vis=("arvore", [(0, "projeto/", "", True),
                              (1, "AGENTS.md", "porta de entrada: o que é, o que ler, comandos, regras", False),
                              (1, "context/overview.md", "o projeto em poucas linhas, para quem chega", False),
@@ -569,7 +569,7 @@ PAGINAS.append(dict(
                      "**Revisar**: procura contradição e página velha"]),
         dict(t="Lado a lado",
              vis=("tabela", (["Desenho", "Arquivo de regras", "Onde fica o estado", "Para quê"],
-                             [["Núcleo INEMA", "`AGENTS.md`", "`context/`, `tasks/`, `handoffs/`", "continuar o trabalho entre sessões"],
+                             [["Núcleo ARCKHÉ AI", "`AGENTS.md`", "`context/`, `tasks/`, `handoffs/`", "continuar o trabalho entre sessões"],
                               ["AGENTS.md (aberto)", "`AGENTS.md`", "no próprio projeto", "um formato para todos os agentes"],
                               ["Skills (Anthropic, Vercel, Codex)", "`SKILL.md`", "pasta da skill", "procedimento que se repete"],
                               ["Conductor (Google)", "`product.md`, `workflow.md`", "`tracks/`", "planejar e executar por frente"],
@@ -595,7 +595,7 @@ PAGINAS.append(dict(
     pilulas=["SOUL.md", "USER.md", "memória", "INTELECTO"],
     nm="INTELECTO", esp="os arquivos do Jarvis",
     manchete=["Ele tem uma personalidade.", "Ele sabe quem você é.", "Tudo escrito em arquivos."],
-    lead="O INTELECTO é a receita da INEMA para montar um assistente pessoal em Python. A identidade dele fica em quatro arquivos Markdown que você edita; a memória, num banco no seu computador.",
+    lead="O INTELECTO é a receita da ARCKHÉ AI para montar um assistente pessoal em Python. A identidade dele fica em quatro arquivos Markdown que você edita; a memória, num banco no seu computador.",
     fatos=["Exemplo mínimo roda sem internet, sem pip e sem chave", "Cérebro trocável: assinatura, modelo local ou nuvem",
            "Comando perigoso pede o seu OK"],
     visual=("arvore", [(0, "identidade/", "", True), (1, "SOUL.md", "jeito de ser", False), (1, "AGENTS.md", "regras", False),
@@ -622,9 +622,9 @@ PAGINAS.append(dict(
                               ("🧪", "Testes", ["Provam que cada peça funciona", "Rodam sem internet"])])),
         dict(t="Rodar o exemplo que prova o caminho",
              txt=["O `exemplo-jarvis` usa só a biblioteca padrão do Python e um cérebro de mentira. Serve para ver memória e laço funcionando antes de ligar qualquer coisa de verdade."],
-             cmd=cmd((MAC, ["cd ~/projetos", "git clone https://github.com/inematds/intelecto.git", "cd intelecto/exemplo-jarvis",
+             cmd=cmd((MAC, ["cd ~/projetos", "git clone https://github.com/linnoff88-dev/intelecto.git", "cd intelecto/exemplo-jarvis",
                             "python3 -m unittest discover -s . -p 'test_*.py' -v", "> OK", "python3 smoke.py", ">> USER : lembre que meu nome é ...", ">> JARVIS: Seu nome é ..."]),
-                     (WIN, ["# sem Python? winget install Python.Python.3.12 (parte 5) e reabra o terminal", "cd ~\\projetos", "git clone https://github.com/inematds/intelecto.git", "cd intelecto\\exemplo-jarvis",
+                     (WIN, ["# sem Python? winget install Python.Python.3.12 (parte 5) e reabra o terminal", "cd ~\\projetos", "git clone https://github.com/linnoff88-dev/intelecto.git", "cd intelecto\\exemplo-jarvis",
                             "python -m unittest discover -s . -p 'test_*.py' -v", "python smoke.py"])),
              dica=("Pronto quando:", "os testes terminam com **OK** e o `smoke.py` mostra o nome gravado no banco.")),
         dict(t="A mercearia: escolher os ingredientes",
@@ -634,11 +634,11 @@ PAGINAS.append(dict(
                                                "Construa o meu assistente a partir de meu-assistente.md e do doc/intelecto.md, um item por vez, com teste para cada um."]))),
         dict(t="A versão que roda de verdade: INTELECTO v2",
              txt=["A v2 já vem pronta: sem dependências, com testes, e o cérebro pode ser a sua assinatura do Claude ou do Codex. Tudo do assistente fica em `~/.intelecto2/`."],
-             cmd=cmd((MAC, ["cd ~/projetos && git clone https://github.com/inematds/intelecto-v2 && cd intelecto-v2",
+             cmd=cmd((MAC, ["cd ~/projetos && git clone https://github.com/linnoff88-dev/intelecto-v2 && cd intelecto-v2",
                             "# demonstração completa, sem internet e sem modelo", "python3 -m intelecto demo",
                             "# escolhe nome, personalidade e cérebro", "python3 -m intelecto configurar",
                             "python3 -m intelecto verificar", "# conversar usando a sua assinatura", "python3 -m intelecto conversar --provedor claude --modelo sonnet"]),
-                     (WIN, ["cd ~\\projetos; git clone https://github.com/inematds/intelecto-v2; cd intelecto-v2",
+                     (WIN, ["cd ~\\projetos; git clone https://github.com/linnoff88-dev/intelecto-v2; cd intelecto-v2",
                             "# no Windows o comando é python (sem o 3)", "python -m intelecto demo", "python -m intelecto configurar",
                             "python -m intelecto verificar", "python -m intelecto conversar --provedor claude --modelo sonnet"])),
              vis=("arvore", [(0, "~/.intelecto2/", "", True), (1, "config.json", "nome, cérebro, onde rodar comandos", False),
@@ -649,7 +649,7 @@ PAGINAS.append(dict(
             "Você editou o `SOUL.md` e o assistente passou a responder no tom que você escreveu",
             "Você sabe em qual arquivo mudar o jeito, as regras e o que ele sabe de você"],
     aprofunde=[("Curso Do chat ao agente · degrau 2: o seu Jarvis", CURSO_JARVIS),
-               ("A mercearia do INTELECTO (escolher funções e exportar o meu-assistente.md)", "https://inematds.github.io/intelecto/doc/framework-comparison-pt.html"),
+               ("A mercearia do INTELECTO (escolher funções e exportar o meu-assistente.md)", "https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/intelecto/doc/framework-comparison-pt.html"),
                ("INTELECTO (repositório)", INTELECTO), ("INTELECTO v2 (repositório)", INTELECTO_V2)],
 ))
 
@@ -674,9 +674,9 @@ PAGINAS.append(dict(
                               ("👥", "Grupo", ["Várias pessoas e o bot", "O bot só lê tudo se a privacidade for desligada"]),
                               ("🗂️", "Grupo com tópicos", ["Um grupo dividido em assuntos (fórum)", "Um tópico por projeto ou série"]),
                               ("📣", "Canal", ["Só quem administra publica", "Os outros só leem: avisos e publicações"])])),
-        dict(t="Como a INEMA organiza",
+        dict(t="Como a ARCKHÉ AI organiza",
              txt=["Os grupos da comunidade são divididos em tópicos: cada conteúdo novo ganha um tópico, e um tópico **MENU** reúne os títulos com link. Quem chega abre o MENU e acha tudo."],
-             vis=("arvore", [(0, "INEMA.AGENTES  (grupo com tópicos)", "", True), (1, "MENU", "título + link de cada tópico", False),
+             vis=("arvore", [(0, "ARCKHÉ AI.AGENTES  (grupo com tópicos)", "", True), (1, "MENU", "título + link de cada tópico", False),
                              (1, "imersao-chat-agentes", "este conteúdo", False), (1, "outro-projeto", "", False)], "Grupo com tópicos e MENU"),
              dica=("Para o seu Jarvis:", "a conversa privada é o canal de trabalho; um grupo com tópicos serve para separar avisos por assunto.")),
         dict(t="Criar o bot e guardar o token",
@@ -723,7 +723,7 @@ PAGINAS.append(dict(
     pilulas=["INTELECTO v1/v2", "Jarvis local", "Jarvis na prática"],
     nm="Jarvis", esp="as versões",
     manchete=["Cada versão ensinou algo.", "Umas ficaram pelo caminho.", "Hoje a base é o INTELECTO v2."],
-    lead="O Jarvis da INEMA passou por várias formas: curso, aplicação web, voz local, assistente com três cérebros, evento em 3D. Ver o caminho ajuda a entender por que o desenho atual é como é.",
+    lead="O Jarvis da ARCKHÉ AI passou por várias formas: curso, aplicação web, voz local, assistente com três cérebros, evento em 3D. Ver o caminho ajuda a entender por que o desenho atual é como é.",
     fatos=["Referência de hoje: INTELECTO v2", "Cérebro pela assinatura do Claude ou do Codex", "Cada versão está num repositório próprio"],
     visual=("fluxo", [("📚", "Curso", "set/2026"), ("🌐", "v7 web", "set/2026"), ("🧠", "INTELECTO v2", "nov/2026"), ("🎯", "Na prática", "nov/2026")]),
     kicker="Apresentação", botao="Começar pelo slide 1",
@@ -751,7 +751,7 @@ PAGINAS.append(dict(
     ],
     pronto=["Você sabe dizer o que mudou do INTELECTO v1 para o v2",
             "Você escolheu o cérebro do seu Jarvis (assinatura, local ou nuvem) e sabe por quê"],
-    aprofunde=[("Imersão Jarvis 3D (evento no navegador)", "https://eventos.inema.club/imersao-jarvis-3d/"),
+    aprofunde=[("Imersão Jarvis 3D (evento no navegador)", "https://eventos.arckhe/imersao-jarvis-3d/"),
                ("Curso Do chat ao agente · degrau 2: o seu Jarvis", CURSO_JARVIS), ("INTELECTO v2", INTELECTO_V2)],
 ))
 
@@ -810,11 +810,11 @@ PAGINAS.append(dict(
 PAGINAS.append(dict(
     id="tarde/5-o-v3", turno="tarde", ico="🛰️", rotulo="Tópico 5",
     titulo="O v3: o Jarvis que roda todo dia",
-    resumo="O assistente que o Nei Maldaner, criador da INEMA, usa no dia a dia: fila de tarefas, roteador, Claude e Codex pela assinatura, memória, agenda e travas.",
+    resumo="O assistente que o Nei Maldaner, criador da ARCKHÉ AI, usa no dia a dia: fila de tarefas, roteador, Claude e Codex pela assinatura, memória, agenda e travas.",
     pilulas=["fila", "roteador", "motores", "memória"],
     nm="v3", esp="o Jarvis em produção",
     manchete=["Você manda pelo Telegram.", "Ele decide quem resolve.", "O trabalho volta pronto."],
-    lead="O v3 é o assistente pessoal do Nei Maldaner, criador da INEMA e instrutor da imersão, em uso diário. É o que o INTELECTO ensina, crescido: fila de tarefas, um roteador que separa conversa de trabalho, Claude e Codex pela assinatura, memória, agenda e uma guarda que esconde segredos.",
+    lead="O v3 é o assistente pessoal do Nei Maldaner, criador da ARCKHÉ AI e instrutor da imersão, em uso diário. É o que o INTELECTO ensina, crescido: fila de tarefas, um roteador que separa conversa de trabalho, Claude e Codex pela assinatura, memória, agenda e uma guarda que esconde segredos.",
     fatos=["Serviço ligado o tempo todo", "Pedidos pesados viram tarefas numa fila", "Toda resposta passa por uma guarda de segredos"],
     visual=("fluxo", [("📱", "Telegram", "mensagem"), ("🚦", "Roteador", "conversa ou trabalho?"), ("📋", "Fila", "tarefa"), ("🤖", "Claude / Codex", "pela assinatura"), ("🛡️", "Guarda", "esconde segredos")]),
     kicker="Apresentação", botao="Começar pelo slide 1",
@@ -851,5 +851,5 @@ PAGINAS.append(dict(
     ],
     pronto=["Você desenha o caminho de uma mensagem no v3, do Telegram à resposta",
             "Você sabe qual peça do v3 o seu Jarvis precisa primeiro"],
-    aprofunde=[("Curso Do chat ao agente · degrau 3: filas", "https://inematds.github.io/do-chat-ao-agente-filas-v72/")],
+    aprofunde=[("Curso Do chat ao agente · degrau 3: filas", "https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/do-chat-ao-agente-filas-v72/")],
 ))

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Docker en tu PC y en la VPS · Del chat al agente</title>
 <meta name="description" content="Docker empaqueta los programas con todo lo que necesitan en una caja que funciona igual en la laptop y en el servidor. La inmersión tiene una caja lista con las herramientas de los tres días.">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/imersao-chat-agentes/manha/3-docker/"><link rel="alternate" hreflang="en" href="https://inematds.github.io/imersao-chat-agentes/en/manha/3-docker/"><link rel="alternate" hreflang="es" href="https://inematds.github.io/imersao-chat-agentes/es/manha/3-docker/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/manha/3-docker/"><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/en/manha/3-docker/"><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/es/manha/3-docker/">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧭</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
@@ -14,11 +14,9 @@
 <body>
 <div class="topo"><div class="wrap">
   <span class="marca">
-    <a class="logo" href="../../../es/">🧭 Del chat al agente</a>
+    <a class="logo" href="../../../es/">Del chat al agente</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Menu"><a href="../../../es/">Inicio</a><a class="on" href="../../../es/manha/">Mañana</a><a href="../../../es/tarde/">Tarde</a></nav>
   <span class="lang" aria-label="Idioma"><a href="../../../manha/3-docker/">PT</a><a href="../../../en/manha/3-docker/">EN</a><a class="on" aria-current="true" href="../../../es/manha/3-docker/">ES</a></span>
@@ -64,16 +62,16 @@
 <span class="p">$ </span><span class="cmd">docker compose exec agente bash</span>
 <span class="p">$ </span><span class="cmd">docker compose logs -f</span>
 <span class="p">$ </span><span class="cmd">docker compose down</span></pre></div></div><p class="dica"><b><code>restart: unless-stopped</code></b> hace que la caja vuelva a arrancar en la VPS cuando se reinicia el servidor.</p></article><article class="slide" id="s5"><header><span class="n">5</span><h3>La caja de la inmersión</h3></header><p class="txt">El proyecto <b>chat-agentes-docker</b> ya trae todo lo que se usa durante los tres días: Claude Code y Codex, Git, Node 22, Python, Whisper y los kits ya descargados. La caja trae las herramientas. El acceso a tu suscripción y los tokens siguen siendo tuyos.</p><ul class="pontos"><li>En la PC: ideal para probar sin instalar nada en el sistema</li><li>En la VPS: la caja queda encendida las 24 horas con <code>restart: unless-stopped</code></li><li>Las sesiones de Claude y Codex se guardan en un volumen y se conservan cuando vuelves a crear la caja</li></ul><div class="corpo"><div class="term"><div class="barra"><span class="bol"></span><span class="bol"></span><span class="bol"></span><span class="abas"><span class="aba" aria-selected="true">Mac / Linux</span></span><button class="copia" type="button">Copiar</button></div><pre data-so="maclinux"><span class="p">$ </span><span class="cmd">cd ~/projetos</span>
-<span class="p">$ </span><span class="cmd">git clone https://github.com/inematds/chat-agentes-docker.git</span>
+<span class="p">$ </span><span class="cmd">git clone https://github.com/linnoff88-dev/chat-agentes-docker.git</span>
 <span class="p">$ </span><span class="cmd">cd chat-agentes-docker</span>
 <span class="c"># sigue el README. Ahí se explica cómo iniciar la caja y dónde se guardan las sesiones</span></pre></div></div></article><article class="slide" id="s6"><header><span class="n">6</span><h3>Precauciones</h3></header><ul class="pontos"><li><code>docker system prune</code> borra las cajas detenidas y las imágenes sin uso. Lee lo que va a borrar antes de confirmar</li><li>Mantén los secretos fuera de la imagen. Usa un archivo <code>.env</code> con <code>--env-file .env</code> y deja el <code>.env</code> fuera de Git</li><li>En la VPS, publica solo los puertos que necesites (<code>-p</code>). Cada puerto abierto queda expuesto a internet</li></ul></article></div></div></section>
-<section class="extra"><div class="wrap"><div class="pronto"><h3>✓ Listo cuando</h3><ul><li><code>docker run --rm hello-world</code> muestra "Hello from Docker!" en tu PC o en la VPS</li><li>Entras en una caja con <code>docker run --rm -it ... bash</code> y ves tu carpeta en <code>/app</code></li><li>Puedes explicar qué queda en la imagen, qué queda en el contenedor y qué queda en el volumen</li></ul></div><div class="pronto" style="border-left-color:var(--fill);margin-top:16px"><h3>Para ir más allá</h3><ul><li><a href="https://inematds.github.io/chat-agentes-docker/guia/" target="_blank" rel="noopener">Guía de la caja de la inmersión (chat-agentes-docker)</a></li></ul></div><div class="vizinhos" style="margin-top:26px"><a href="../../../es/manha/2-wsl/"><small>Anterior</small><b>WSL: Linux dentro de Windows</b></a><a class="prox" href="../../../es/manha/4-claude-codex-arquivos/"><small>Siguiente</small><b>Los archivos de Claude y Codex</b></a></div></div></section></main>
+<section class="extra"><div class="wrap"><div class="pronto"><h3>✓ Listo cuando</h3><ul><li><code>docker run --rm hello-world</code> muestra "Hello from Docker!" en tu PC o en la VPS</li><li>Entras en una caja con <code>docker run --rm -it ... bash</code> y ves tu carpeta en <code>/app</code></li><li>Puedes explicar qué queda en la imagen, qué queda en el contenedor y qué queda en el volumen</li></ul></div><div class="pronto" style="border-left-color:var(--fill);margin-top:16px"><h3>Para ir más allá</h3><ul><li><a href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/guia/" target="_blank" rel="noopener">Guía de la caja de la inmersión (chat-agentes-docker)</a></li></ul></div><div class="vizinhos" style="margin-top:26px"><a href="../../../es/manha/2-wsl/"><small>Anterior</small><b>WSL: Linux dentro de Windows</b></a><a class="prox" href="../../../es/manha/4-claude-codex-arquivos/"><small>Siguiente</small><b>Los archivos de Claude y Codex</b></a></div></div></section></main>
 <div class="controle" role="group" aria-label="Presentar"><button type="button" data-ant>← Anterior</button><span></span><button type="button" data-prox>Siguiente →</button><button type="button" data-sair>Salir (Esc)</button></div>
 <footer><div class="wrap">
   <nav aria-label="Rodapé">
-    <span>Inmersión Del chat al agente · INEMA.CLUB</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/imersao-chat-agentes" target="_blank" rel="noopener">GitHub</a>
+    <span>Inmersión Del chat al agente · ARCKHÉ AI</span>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-imersao-chat-agentes" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>

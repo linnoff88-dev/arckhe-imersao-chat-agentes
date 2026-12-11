@@ -1,8 +1,8 @@
 # Imersão Do chat ao agente — páginas de apresentação
 
-- Conta e autoria: inematds <inematds@gmail.com> (author e committer).
+- Conta e autoria: linnoff88-dev <linnoff88-dev@gmail.com> (author e committer).
 - Conteúdo: `conteudo/paginas.py` (fonte única, PT). Gerador: `scripts/build.py`. Não edite o HTML gerado.
-- Tradução: `python3 scripts/build.py --textos` e depois `python3 scripts/traduz.py en es` (tradutor central `inema-traduz`, pela assinatura; nunca API).
+- Tradução: `python3 scripts/build.py --textos` e depois `python3 scripts/traduz.py en es` (tradutor central `arckhe-traduz`, pela assinatura; nunca API).
 - Antes de publicar: `python3 scripts/build.py --estrito` e `python3 scripts/confere.py` saindo 0.
 - Comandos nas páginas: só os testados (caixa da imersão `chat-agentes-docker/PASSO-A-PASSO.md`, READMEs do INTELECTO) ou da documentação oficial. IP de exemplo: 203.0.113.x. Nenhum token, chave, chat ID ou IP real.
 - As páginas ficam em `manha/` e `tarde/`, fora de `guia/`: são apresentações com comandos, a pedido do Nei (11/12/2026).

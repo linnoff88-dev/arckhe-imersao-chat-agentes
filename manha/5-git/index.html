@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Git, GitHub e a instalação do agente · Do chat ao agente</title>
 <meta name="description" content="O Git é o histórico do projeto: cada mudança do agente vira uma versão que você pode ver e desfazer. Aqui você instala as ferramentas, entra pela assinatura e faz o primeiro commit.">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/imersao-chat-agentes/manha/5-git/"><link rel="alternate" hreflang="en" href="https://inematds.github.io/imersao-chat-agentes/en/manha/5-git/"><link rel="alternate" hreflang="es" href="https://inematds.github.io/imersao-chat-agentes/es/manha/5-git/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/manha/5-git/"><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/en/manha/5-git/"><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/es/manha/5-git/">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧭</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
@@ -14,11 +14,9 @@
 <body>
 <div class="topo"><div class="wrap">
   <span class="marca">
-    <a class="logo" href="../../">🧭 Do chat ao agente</a>
+    <a class="logo" href="../../">Do chat ao agente</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Menu"><a href="../../">Início</a><a class="on" href="../../manha/">Manhã</a><a href="../../tarde/">Tarde</a></nav>
   <span class="lang" aria-label="Idioma"><a class="on" aria-current="true" href="../../manha/5-git/">PT</a><a href="../../en/manha/5-git/">EN</a><a href="../../es/manha/5-git/">ES</a></span>
@@ -104,13 +102,13 @@
 <span class="o">0</span></pre><pre data-so="windowspower" hidden><span class="p">PS&gt; </span><span class="cmd">git status</span>
 <span class="p">PS&gt; </span><span class="cmd">git ls-files | Select-String -Pattern &#x27;^\.env$&#x27;</span>
 <span class="c"># não deve mostrar nada</span></pre></div></div></article></div></div></section>
-<section class="extra"><div class="wrap"><div class="pronto"><h3>✓ Pronto quando</h3><ul><li><code>git --version</code>, <code>gh --version</code> e <code>claude --version</code> (ou <code>codex --version</code>) mostram números</li><li><code>codex login status</code> mostra "Logged in using ChatGPT" ou <code>claude auth status</code> mostra o login</li><li><code>git status</code> mostra "working tree clean" e o <code>.env</code> não aparece em <code>git ls-files</code></li><li>O repositório existe no seu GitHub como privado</li></ul></div><div class="pronto" style="border-left-color:var(--fill);margin-top:16px"><h3>Para ir além</h3><ul><li><a href="https://inematds.github.io/do-chat-ao-agente-terminal-v72/" target="_blank" rel="noopener">Curso Do chat ao agente · degrau 1: o terminal</a></li></ul></div><div class="vizinhos" style="margin-top:26px"><a href="../../manha/4-claude-codex-arquivos/"><small>Anterior</small><b>Os arquivos do Claude e do Codex</b></a><a class="prox" href="../../manha/6-pastas-e-md/"><small>Próximo</small><b>Por que pastas e arquivos .md importam</b></a></div></div></section></main>
+<section class="extra"><div class="wrap"><div class="pronto"><h3>✓ Pronto quando</h3><ul><li><code>git --version</code>, <code>gh --version</code> e <code>claude --version</code> (ou <code>codex --version</code>) mostram números</li><li><code>codex login status</code> mostra "Logged in using ChatGPT" ou <code>claude auth status</code> mostra o login</li><li><code>git status</code> mostra "working tree clean" e o <code>.env</code> não aparece em <code>git ls-files</code></li><li>O repositório existe no seu GitHub como privado</li></ul></div><div class="pronto" style="border-left-color:var(--fill);margin-top:16px"><h3>Para ir além</h3><ul><li><a href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/do-chat-ao-agente-terminal-v72/" target="_blank" rel="noopener">Curso Do chat ao agente · degrau 1: o terminal</a></li></ul></div><div class="vizinhos" style="margin-top:26px"><a href="../../manha/4-claude-codex-arquivos/"><small>Anterior</small><b>Os arquivos do Claude e do Codex</b></a><a class="prox" href="../../manha/6-pastas-e-md/"><small>Próximo</small><b>Por que pastas e arquivos .md importam</b></a></div></div></section></main>
 <div class="controle" role="group" aria-label="Apresentar"><button type="button" data-ant>← Anterior</button><span></span><button type="button" data-prox>Próximo →</button><button type="button" data-sair>Sair (Esc)</button></div>
 <footer><div class="wrap">
   <nav aria-label="Rodapé">
-    <span>Imersão Do chat ao agente · INEMA.CLUB</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/imersao-chat-agentes" target="_blank" rel="noopener">GitHub</a>
+    <span>Imersão Do chat ao agente · ARCKHÉ AI</span>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-imersao-chat-agentes" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>

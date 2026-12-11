@@ -1,14 +1,17 @@
 # Inmersión Del chat al agente · Día 1
 
+![ARCKHÉ AI](capa/capa.png)
+
+
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## Qué es
 
 Material de presentación del Día 1 de la inmersión presencial **Del chat al agente** (del 11 al 13 de diciembre de 2026). Por la mañana se cubren los fundamentos que nadie enseña, desde la terminal en Mac y Windows, las carpetas, la clave SSH, la VPS, WSL y Docker hasta los archivos de Claude Code y Codex, Git y la estructura de carpetas que da contexto a la IA. Por la tarde, el tema es tu propio Jarvis, con los archivos de INTELECTO, Telegram y sus canales, las versiones de Jarvis, los asistentes del mercado y el v3. Cada tema tiene su propia página de presentación con una explicación breve, un esquema sencillo y los comandos para Mac, Windows y la VPS listos para copiar.
 
-- **Abrir** https://inematds.github.io/imersao-chat-agentes/es/
-- **Mañana** https://inematds.github.io/imersao-chat-agentes/es/manha/
-- **Tarde** https://inematds.github.io/imersao-chat-agentes/es/tarde/
+- **Abrir** https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/es/
+- **Mañana** https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/es/manha/
+- **Tarde** https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/es/tarde/
 - En inglés (`/en/`) · en español (`/es/`)
 
 Cada página tiene el botón **Presentar**. Se muestra una diapositiva por pantalla. Usa las flechas del teclado para navegar y Esc para salir.
@@ -17,10 +20,10 @@ Para abrir directamente una diapositiva, usa `…/es/manha/1-terminal-ssh/#apres
 ## Las tres perspectivas
 
 - **Roadmap (qué entender)** · Estas páginas.
-- **Kit (qué puedes ejecutar)** · El [paquete de la inmersión](https://github.com/inematds/chat-agentes-docker) (todo en Docker) y
-  [INTELECTO](https://github.com/inematds/intelecto) / [INTELECTO v2](https://github.com/inematds/intelecto-v2).
+- **Kit (qué puedes ejecutar)** · El [paquete de la inmersión](https://github.com/linnoff88-dev/chat-agentes-docker) (todo en Docker) y
+  [INTELECTO](https://github.com/linnoff88-dev/intelecto) / [INTELECTO v2](https://github.com/linnoff88-dev/intelecto-v2).
 - **Playbook (de la carpeta vacía al sistema)** · Las instrucciones paso a paso ya probadas están en
-  [`chat-agentes-docker/PASSO-A-PASSO.md`](https://github.com/inematds/chat-agentes-docker/blob/main/PASSO-A-PASSO.md).
+  [`chat-agentes-docker/PASSO-A-PASSO.md`](https://github.com/linnoff88-dev/chat-agentes-docker/blob/main/PASSO-A-PASSO.md).
 
 ## El proceso de principio a fin
 
@@ -29,7 +32,7 @@ Para abrir directamente una diapositiva, usa `…/es/manha/1-terminal-ssh/#apres
 | 1 | Escribir o modificar el contenido (PT) | editar `conteudo/paginas.py` | 🧠 sesión con Nei |
 | 2 | Generar las páginas en PT | `python3 scripts/build.py --lang=pt` | ⚙️ script |
 | 3 | Enumerar los textos traducibles | `python3 scripts/build.py --textos` | ⚙️ script |
-| 4 | Traducir lo que falta (EN/ES) con el traductor central | `python3 scripts/traduz.py en es` | 🤖 `inema-traduz` (suscripción) |
+| 4 | Traducir lo que falta (EN/ES) con el traductor central | `python3 scripts/traduz.py en es` | 🤖 `arckhe-traduz` (suscripción) |
 | 5 | Generar las versiones en PT, EN y ES y comprobar que todo esté traducido | `python3 scripts/build.py --estrito` | ⚙️ script |
 | 6 | Comprobar los enlaces y los textos | `python3 scripts/confere.py` | ⚙️ script |
 | 7 | Publicar | `git add -A && git commit -m "…" && git push` | 🧠 sesión |
@@ -50,10 +53,10 @@ La estructura del proyecto es la siguiente.
 ```
 conteudo/paginas.py   contenido de todas las páginas (fuente única, PT)
 scripts/build.py      generador (PT en la raíz, EN en en/, ES en es/)
-scripts/traduz.py     traducción mediante inema-traduz (sin usar la API)
+scripts/traduz.py     traducción mediante arckhe-traduz (sin usar la API)
 scripts/confere.py    comprueba los enlaces internos, los comandos y los textos sin traducir
 i18n/en.json, es.json textos traducidos (PT → traducción)
-assets/site.css, .js  diseño visual (misma base que la guía INEMA) y modo de presentación
+assets/site.css, .js  diseño visual (misma base que la guía ARCKHÉ AI) y modo de presentación
 manha/, tarde/        páginas generadas (no editar a mano)
 ```
 

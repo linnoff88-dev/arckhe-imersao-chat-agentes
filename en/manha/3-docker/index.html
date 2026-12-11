@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Docker on your PC and VPS · From chat to agent</title>
 <meta name="description" content="Docker packages programs and everything they need into a container that runs the same way on your laptop and server. The workshop has a ready-to-use container with the tools for all three days.">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/imersao-chat-agentes/manha/3-docker/"><link rel="alternate" hreflang="en" href="https://inematds.github.io/imersao-chat-agentes/en/manha/3-docker/"><link rel="alternate" hreflang="es" href="https://inematds.github.io/imersao-chat-agentes/es/manha/3-docker/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/manha/3-docker/"><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/en/manha/3-docker/"><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/es/manha/3-docker/">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧭</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
@@ -14,11 +14,9 @@
 <body>
 <div class="topo"><div class="wrap">
   <span class="marca">
-    <a class="logo" href="../../../en/">🧭 From chat to agent</a>
+    <a class="logo" href="../../../en/">From chat to agent</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Menu"><a href="../../../en/">Home</a><a class="on" href="../../../en/manha/">Morning</a><a href="../../../en/tarde/">Afternoon</a></nav>
   <span class="lang" aria-label="Language"><a href="../../../manha/3-docker/">PT</a><a class="on" aria-current="true" href="../../../en/manha/3-docker/">EN</a><a href="../../../es/manha/3-docker/">ES</a></span>
@@ -64,16 +62,16 @@
 <span class="p">$ </span><span class="cmd">docker compose exec agente bash</span>
 <span class="p">$ </span><span class="cmd">docker compose logs -f</span>
 <span class="p">$ </span><span class="cmd">docker compose down</span></pre></div></div><p class="dica"><b><code>restart: unless-stopped</code></b> keeps the box running on your VPS after the server restarts.</p></article><article class="slide" id="s5"><header><span class="n">5</span><h3>The workshop box</h3></header><p class="txt">The <b>chat-agentes-docker</b> project comes with everything you’ll use over the three days: Claude Code and Codex, Git, Node 22, Python, Whisper, and the kits already downloaded. The box comes with the tools. You use your own subscription login and tokens.</p><ul class="pontos"><li>On your PC: good for testing without installing anything on your system</li><li>On your VPS: the box stays on 24 hours a day with <code>restart: unless-stopped</code></li><li>Claude and Codex logins are stored in a volume, so they stay there when you recreate the box</li></ul><div class="corpo"><div class="term"><div class="barra"><span class="bol"></span><span class="bol"></span><span class="bol"></span><span class="abas"><span class="aba" aria-selected="true">Mac / Linux</span></span><button class="copia" type="button">Copy</button></div><pre data-so="maclinux"><span class="p">$ </span><span class="cmd">cd ~/projetos</span>
-<span class="p">$ </span><span class="cmd">git clone https://github.com/inematds/chat-agentes-docker.git</span>
+<span class="p">$ </span><span class="cmd">git clone https://github.com/linnoff88-dev/chat-agentes-docker.git</span>
 <span class="p">$ </span><span class="cmd">cd chat-agentes-docker</span>
 <span class="c"># follow the README. It shows you how to start the box and where the logins are stored</span></pre></div></div></article><article class="slide" id="s6"><header><span class="n">6</span><h3>Precautions</h3></header><ul class="pontos"><li><code>docker system prune</code> removes stopped boxes and unused images. Read what it will remove before you confirm</li><li>Keep secrets out of the image. Use an <code>.env</code> file with <code>--env-file .env</code> and keep <code>.env</code> out of Git</li><li>On your VPS, only publish ports (<code>-p</code>) when you need them. Every open port is exposed to the internet</li></ul></article></div></div></section>
-<section class="extra"><div class="wrap"><div class="pronto"><h3>✓ Done when</h3><ul><li><code>docker run --rm hello-world</code> shows "Hello from Docker!" on your PC or VPS</li><li>You can enter a container with <code>docker run --rm -it ... bash</code> and see your folder at <code>/app</code></li><li>You can explain what goes in the image, the container, and the volume</li></ul></div><div class="pronto" style="border-left-color:var(--fill);margin-top:16px"><h3>Go further</h3><ul><li><a href="https://inematds.github.io/chat-agentes-docker/guia/" target="_blank" rel="noopener">Workshop container guide (chat-agentes-docker)</a></li></ul></div><div class="vizinhos" style="margin-top:26px"><a href="../../../en/manha/2-wsl/"><small>Previous</small><b>WSL: Linux inside Windows</b></a><a class="prox" href="../../../en/manha/4-claude-codex-arquivos/"><small>Next</small><b>Claude and Codex files</b></a></div></div></section></main>
+<section class="extra"><div class="wrap"><div class="pronto"><h3>✓ Done when</h3><ul><li><code>docker run --rm hello-world</code> shows "Hello from Docker!" on your PC or VPS</li><li>You can enter a container with <code>docker run --rm -it ... bash</code> and see your folder at <code>/app</code></li><li>You can explain what goes in the image, the container, and the volume</li></ul></div><div class="pronto" style="border-left-color:var(--fill);margin-top:16px"><h3>Go further</h3><ul><li><a href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/guia/" target="_blank" rel="noopener">Workshop container guide (chat-agentes-docker)</a></li></ul></div><div class="vizinhos" style="margin-top:26px"><a href="../../../en/manha/2-wsl/"><small>Previous</small><b>WSL: Linux inside Windows</b></a><a class="prox" href="../../../en/manha/4-claude-codex-arquivos/"><small>Next</small><b>Claude and Codex files</b></a></div></div></section></main>
 <div class="controle" role="group" aria-label="Present"><button type="button" data-ant>← Previous</button><span></span><button type="button" data-prox>Next →</button><button type="button" data-sair>Exit (Esc)</button></div>
 <footer><div class="wrap">
   <nav aria-label="Rodapé">
-    <span>Immersion From chat to agent · INEMA.CLUB</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/imersao-chat-agentes" target="_blank" rel="noopener">GitHub</a>
+    <span>Immersion From chat to agent · ARCKHÉ AI</span>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-imersao-chat-agentes" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Light theme</button>
 </div></footer>

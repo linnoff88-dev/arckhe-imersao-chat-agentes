@@ -1,5 +1,8 @@
 # Imersão Do chat ao agente · Dia 1
 
+![ARCKHÉ AI](capa/capa.png)
+
+
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## O que é
@@ -10,9 +13,9 @@ Codex, Git e a estrutura de pastas que dá contexto à IA. À tarde, o seu Jarvi
 seus canais, as versões do Jarvis, os assistentes do mercado e o v3. Cada tópico é uma página de apresentação com
 explicação curta, desenho simples e os comandos do Mac, do Windows e da VPS prontos para copiar.
 
-- **Abrir:** https://inematds.github.io/imersao-chat-agentes/
-- **Manhã:** https://inematds.github.io/imersao-chat-agentes/manha/
-- **Tarde:** https://inematds.github.io/imersao-chat-agentes/tarde/
+- **Abrir:** https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/
+- **Manhã:** https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/manha/
+- **Tarde:** https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/tarde/
 - Em inglês: `/en/` · em espanhol: `/es/`
 
 Cada página tem o botão **Apresentar**: um slide por tela, setas do teclado para navegar, Esc para sair.
@@ -21,10 +24,10 @@ Para abrir direto num slide: `…/manha/1-terminal-ssh/#apresentar-5`.
 ## As três visões
 
 - **Roadmap (o que entender):** estas páginas.
-- **Kit (o que roda):** a [caixa da imersão](https://github.com/inematds/chat-agentes-docker) (tudo num Docker) e o
-  [INTELECTO](https://github.com/inematds/intelecto) / [INTELECTO v2](https://github.com/inematds/intelecto-v2).
+- **Kit (o que roda):** a [caixa da imersão](https://github.com/linnoff88-dev/chat-agentes-docker) (tudo num Docker) e o
+  [INTELECTO](https://github.com/linnoff88-dev/intelecto) / [INTELECTO v2](https://github.com/linnoff88-dev/intelecto-v2).
 - **Playbook (da pasta vazia ao sistema):** o passo a passo testado está em
-  [`chat-agentes-docker/PASSO-A-PASSO.md`](https://github.com/inematds/chat-agentes-docker/blob/main/PASSO-A-PASSO.md).
+  [`chat-agentes-docker/PASSO-A-PASSO.md`](https://github.com/linnoff88-dev/chat-agentes-docker/blob/main/PASSO-A-PASSO.md).
 
 ## O processo, do início ao fim
 
@@ -33,7 +36,7 @@ Para abrir direto num slide: `…/manha/1-terminal-ssh/#apresentar-5`.
 | 1 | Escrever ou mudar o conteúdo (PT) | editar `conteudo/paginas.py` | 🧠 sessão com o Nei |
 | 2 | Gerar as páginas PT | `python3 scripts/build.py --lang=pt` | ⚙️ script |
 | 3 | Listar os textos traduzíveis | `python3 scripts/build.py --textos` | ⚙️ script |
-| 4 | Traduzir o que falta (EN/ES), pelo tradutor central | `python3 scripts/traduz.py en es` | 🤖 `inema-traduz` (assinatura) |
+| 4 | Traduzir o que falta (EN/ES), pelo tradutor central | `python3 scripts/traduz.py en es` | 🤖 `arckhe-traduz` (assinatura) |
 | 5 | Gerar PT, EN e ES e conferir que nada ficou sem tradução | `python3 scripts/build.py --estrito` | ⚙️ script |
 | 6 | Conferir links e textos | `python3 scripts/confere.py` | ⚙️ script |
 | 7 | Publicar | `git add -A && git commit -m "…" && git push` | 🧠 sessão |
@@ -54,17 +57,17 @@ Estrutura:
 ```
 conteudo/paginas.py   conteúdo de todas as páginas (fonte única, PT)
 scripts/build.py      gerador (PT na raiz, EN em en/, ES em es/)
-scripts/traduz.py     tradução pelo inema-traduz (nunca API)
+scripts/traduz.py     tradução pelo arckhe-traduz (nunca API)
 scripts/confere.py    confere links internos, comandos e textos sem tradução
 i18n/en.json, es.json textos traduzidos (PT → tradução)
-assets/site.css, .js  visual (mesma base do guia INEMA) e modo apresentação
+assets/site.css, .js  visual (mesma base do guia ARCKHÉ AI) e modo apresentação
 manha/, tarde/        páginas geradas (não editar à mão)
 ```
 
 Os IPs dos exemplos (203.0.113.x) são da faixa reservada para documentação. Nenhum token, chave ou ID real aparece nas páginas.
 
-## Mais no INEMA.CLUB
+## Mais no ARCKHÉ AI
 
-- Ficha deste curso: https://www.inema.club/cursos/398-do-chat-ao-agente-dia-1-terminal-ssh-git-e-o-seu-jarvis-em-slides-com-os-comandos/
-- Guia: como aprender inteligência artificial: https://www.inema.club/aprender-inteligencia-artificial/
-- Todos os cursos: https://www.inema.club/cursos/
+- Ficha deste curso: https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/cursos/398-do-chat-ao-agente-dia-1-terminal-ssh-git-e-o-seu-jarvis-em-slides-com-os-comandos/
+- Guia: como aprender inteligência artificial: https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/aprender-inteligencia-artificial/
+- Todos os cursos: https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/cursos/

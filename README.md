@@ -13,7 +13,7 @@ Codex, Git e a estrutura de pastas que dá contexto à IA. À tarde, o seu Jarvi
 seus canais, as versões do Jarvis, os assistentes do mercado e o v3. Cada tópico é uma página de apresentação com
 explicação curta, desenho simples e os comandos do Mac, do Windows e da VPS prontos para copiar.
 
-- **Abrir:** https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/
+- **Abrir:** https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/guia/
 - **Manhã:** https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/manha/
 - **Tarde:** https://linnoff88-dev.github.io/arckhe-imersao-chat-agentes/tarde/
 - Em inglês: `/en/` · em espanhol: `/es/`
